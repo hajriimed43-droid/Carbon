@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# Outils
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Environnement
+.env
+
+# Données réelles (ne jamais versionner les données de l'entreprise)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# IDE / OS
+.idea/
+.DS_Store
+Thumbs.db

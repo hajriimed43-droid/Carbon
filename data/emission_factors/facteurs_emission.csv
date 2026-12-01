@@ -1,0 +1,15 @@
+source,unite,facteur_kgco2e,facteur_residuel_kgco2e,libelle,reference
+gaz_naturel,kWh,0.187,,Gaz naturel (kWh PCI),INDICATIF - à remplacer par une source officielle
+fioul_domestique,L,2.70,,Fioul domestique,INDICATIF - à remplacer par une source officielle
+gazole,L,2.66,,Gazole (véhicules),INDICATIF - à remplacer par une source officielle
+essence,L,2.28,,Essence (véhicules),INDICATIF - à remplacer par une source officielle
+R410A,kg,2088,,Fuite de fluide frigorigène R410A (PRG),INDICATIF - à remplacer par une source officielle
+R32,kg,675,,Fuite de fluide frigorigène R32 (PRG),INDICATIF - à remplacer par une source officielle
+electricite_reseau,kWh,0.45,0.50,Électricité du réseau national,INDICATIF - adapter au pays et à l'année
+achats_services,EUR,0.15,,Achats de services (ratio monétaire),INDICATIF - à remplacer par une source officielle
+ordinateur_portable,unite,200,,Ordinateur portable (fabrication),INDICATIF - à remplacer par une source officielle
+fret_routier,t.km,0.10,,Transport routier de marchandises,INDICATIF - à remplacer par une source officielle
+dechets_enfouissement,t,450,,Déchets non dangereux enfouis,INDICATIF - à remplacer par une source officielle
+avion_court_courrier,passager.km,0.23,,Avion court-courrier,INDICATIF - à remplacer par une source officielle
+train,passager.km,0.03,,Train,INDICATIF - à remplacer par une source officielle
+voiture_thermique,km,0.22,,Voiture thermique (trajet domicile-travail),INDICATIF - à remplacer par une source officielle
